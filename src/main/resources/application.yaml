@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: sprout
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: claude-opus-4-5
